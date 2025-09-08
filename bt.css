@@ -1,0 +1,23 @@
+#count{
+    display:block;
+    text-align: center;
+    font-size: 100px;
+}
+#btcontainer{
+    
+    text-align: center;
+}
+.button{
+    
+    font-size: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color:rgb(127, 172, 255);
+    color:azure;
+    transition: background-color 0.25s;
+
+}
+.button:hover{
+    background-color:rgb(44, 116, 249);
+
+}
